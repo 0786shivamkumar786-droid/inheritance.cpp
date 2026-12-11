@@ -18,7 +18,7 @@ class child: public father , public mother {
         cout<<"this is child class"<<endl;
     }
 };
-int main(){
+int main() {
     child c1;
     c1.showfather();
     c1.showmother();
